@@ -13,13 +13,19 @@
 
 ---
 
+
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="shot-home.jpg" width="200" alt="Nijjosho Home"/>
-  <img src="shot-diary.jpg" width="200" alt="Nijjosho Diary"/>
-  <img src="shot-tasks.jpg" width="200" alt="Nijjosho Tasks"/>
-  <img src="shot-money.jpg" width="200" alt="Nijjosho Money"/>
+  <img src="shot-home.jpg" width="30%" alt="Home"/>
+  <img src="shot-diary.jpg" width="30%" alt="Diary"/>
+  <img src="shot-tasks.jpg" width="30%" alt="Tasks"/>
+</p>
+
+<p align="center">
+  <img src="shot-money.jpg" width="30%" alt="Money Manager"/>
+  <img src="conversation.jpg" width="30%" alt="Conversations"/>
+  <img src="moner-kotha.jpg" width="30%" alt="Moner Kotha"/>
 </p>
 
 ---
