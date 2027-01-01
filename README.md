@@ -209,17 +209,19 @@ Available in both Light Mode and Dark Mode.
 
 ⚙️ Platform & Availability
 
-Specification| Details
-Application| NIJOSSHO
-Platform| Android only
-Web Version| Not available
-Desktop Version| Not available
-Interface| Retro / Windows XP inspired
-Themes| Light & Dark
-Languages| বাংলা & English
-Connectivity| Designed for offline-first personal use
+| Specification | Details |
+|---|---|
+| **Application** | NIJOSSHO |
+| **Platform** | Android Only |
+| **Web Version** | Not Available |
+| **Desktop Version** | Not Available |
+| **Interface** | Retro / Windows XP Inspired |
+| **Themes** | Light & Dark |
+| **Languages** | বাংলা & English |
+| **Connectivity** | Offline-First Personal Use |
 
-NIJOSSHO is exclusively an Android application. There are no plans for web or desktop versions.
+NIJOSSHO is exclusively an Android application. There are no web or desktop versions, and no plans to develop them.
+
 
 🖼️ Screenshots Gallery
 
@@ -259,14 +261,14 @@ And that's what NIJOSSHO is about.
 
 ---
 
-👨‍💻 Made by
-
-Azizur Rahman
-
-"Facebook Profile" (https://www.facebook.com/ajijur.z)
+<p align="center">
+  👨‍💻 Made by
+  <br/>
+  <a href="https://www.facebook.com/ajijur.z"><b>Azizur Rahman</b></a>
+</p>
 
 <p align="center">
-  <b>Made with ❤️‍🩹</b>
-  <br>
+  Made with ❤️‍🩹
+  <br/>
   <sub>A little space to put your life back together.</sub>
 </p>
